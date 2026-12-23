@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Практическая работа №3 — DOM</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <main>
+        <header>
+            <p>Практическая работа №3</p>
+            <h1>Работа с DOM-деревом</h1>
+            <p>Шесть задач на события, классы и элементы.</p>
+        </header>
+        <section>
+            <h2>1. Переключатель темы</h2><button id="theme">Светлая тема</button>
+        </section>
+        <section>
+            <h2>2. Счётчик символов</h2><label for="message">Введите текст</label><input id="message"
+                placeholder="Твой текст">
+            <p id="count" aria-live="polite">Введено: 0 / 100</p>
+        </section>
+        <section>
+            <h2>3. Список дел</h2>
+            <form id="todo-form"><input id="todo-input" aria-label="Новое дело"
+                    placeholder="Новое дело"><button>Добавить</button></form>
+            <ul id="tasks"></ul>
+        </section>
+        <section>
+            <h2>4. Фильтр карточек</h2><input id="fruit-search" aria-label="Поиск фруктов" placeholder="Найти фрукт">
+            <div id="fruits" class="fruits">
+                <div>Яблоко</div>
+                <div>Груша</div>
+                <div>Банан</div>
+                <div>Апельсин</div>
+                <div>Ананас</div>
+                <div>Киви</div>
+            </div>
+            <p id="empty" hidden>Ничего не найдено</p>
+        </section>
+        <section>
+            <h2>7. Аккордеон (FAQ)</h2>
+            <div id="faq">
+                <div><button aria-expanded="false">Что такое DOM? <span>+</span></button>
+                    <p hidden>DOM — представление HTML в виде дерева объектов.</p>
+                </div>
+                <div><button aria-expanded="false">Что такое событие? <span>+</span></button>
+                    <p hidden>Действие пользователя или браузера, на которое можно реагировать.</p>
+                </div>
+                <div><button aria-expanded="false">Что такое classList? <span>+</span></button>
+                    <p hidden>Список CSS-классов элемента, который можно изменять.</p>
+                </div>
+            </div>
+        </section>
+        <section>
+            <h2>9. Список с выделением</h2>
+            <ul id="options">
+                <li><button>HTML</button></li>
+                <li><button>CSS</button></li>
+                <li><button>JavaScript</button></li>
+                <li><button>PHP</button></li>
+                <li><button>SQL</button></li>
+            </ul>
+            <p id="chosen">Выбрано: —</p>
+        </section>
+    </main>
+</body>
+
+</html>
